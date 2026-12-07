@@ -2,8 +2,8 @@
 
 # K-Clean
 
-**أداة ويندوز ثلاثية في برنامج واحد: تنظيف عميق، تحليل مساحة الأقراص، وتحسين الذاكرة**
-**Three Windows tools in one app: deep cleaner, disk space analyzer and RAM optimizer**
+**تنظيف عميق، تحليل مساحة الأقراص، تحسين الذاكرة، ومراقبة المعالج وكرت الشاشة في برنامج واحد مجاني**
+**A free Windows app for deep cleaning, disk space analysis, RAM optimization and CPU / GPU monitoring**
 
 واجهة حديثة داكنة وفاتحة · عربي وإنجليزي · يفحص كل الأقراص · يتحدث تلقائياً
 Modern dark / light UI · Arabic and English · scans every drive · updates itself
@@ -18,15 +18,21 @@ Modern dark / light UI · Arabic and English · scans every drive · updates its
 
 ## نبذة عن البرنامج
 
-**K-Clean** يساعدك ترجّع مساحة قرصك وتسرّع جهازك بدون ما تحتاج عدة برامج. فيه ثلاث صفحات:
+**K-Clean** يساعدك ترجّع مساحة قرصك وتسرّع جهازك بدون ما تحتاج عدة برامج. فيه خمس صفحات:
 
 1. **التنظيف**: تختار اللي تبي تنظفه (ملفات مؤقتة، كاش المتصفحات، كاش كرت الشاشة، تقارير الأعطال، سلة المحذوفات، كاش Steam وغيرها)، أو تسوي **تنظيف عميق**. يبحث في **كل الأقراص** مو بس C:.
 2. **تحليل المساحة**: يوريك أي مجلد وأي ملف ياخذ مساحة قرصك، بسرعة (قرص النظام بحدود 7 ثواني)، وتقدر تفتح المجلد وتحذف مباشرة من البرنامج.
 3. **الذاكرة**: تحسين الرام بضغطة وحدة، مع تحسين تلقائي ومراقبة حية.
+4. **المعالج**: معلومات المعالج، تسكير برامج الخلفية اللي تختارها، وخطة الأداء العالي.
+5. **كرت الشاشة**: الاستخدام والحرارة والذاكرة، ومسح كاش الشيدرات.
+
+شرح كل خيار ووش يحذف بالضبط موجود في **[دليل الاستخدام](docs/USER-GUIDE.md)**.
 
 ## About
 
-**K-Clean** gives you back disk space and speeds up your PC without juggling several tools. It has three pages: a **Cleaner** (basic and deep cleaning across every drive), a fast **Disk analyzer** (see what is eating your space, then act on it right there) and a **Memory** optimizer (one-click RAM optimization, auto mode and live monitoring).
+**K-Clean** gives you back disk space and speeds up your PC without juggling several tools. It has five pages: a **Cleaner** (basic and deep cleaning across every drive), a fast **Disk analyzer** (see what is eating your space, then act on it right there), a **Memory** optimizer (one-click RAM optimization, auto mode and live monitoring), a **CPU** page (details, closing the background apps you pick, High performance plan) and a **Graphics card** page (usage, temperature, VRAM, shader cache cleanup).
+
+Every option and exactly what it deletes is explained in the **[User guide](docs/USER-GUIDE.md)**.
 
 ---
 
@@ -112,9 +118,18 @@ K-Clean runs locally. Its only network request is the update check (a plain HTTP
 ## Install from the command line / التثبيت من سطر الأوامر
 
 ```
-winget install kloody60.K-Clean
 scoop bucket add kclean https://github.com/kloody60/scoop-kclean
 scoop install k-clean
 ```
+
+winget: الطلب في مراجعة Microsoft، وأول ما ينقبل يشتغل `winget install kloody60.K-Clean`.
+winget: the package is under review at Microsoft; once accepted, `winget install kloody60.K-Clean` will work.
+
+## المزيد / More
+
+- [دليل الاستخدام / User guide](docs/USER-GUIDE.md)
+- [سجل التغييرات / Changelog](CHANGELOG.md)
+- [الترخيص / License](LICENSE)
+- بلاغ عن مشكلة أو اقتراح / Report a problem or suggest a feature: [Issues](../../issues)
 
 Website / الموقع: https://kloody60.github.io/K-Clean/
