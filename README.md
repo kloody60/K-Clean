@@ -2,8 +2,8 @@
 
 # K-Clean
 
-**تنظيف عميق، تحليل مساحة الأقراص، تحسين الذاكرة، ومراقبة المعالج وكرت الشاشة في برنامج واحد مجاني**
-**A free Windows app for deep cleaning, disk space analysis, RAM optimization and CPU / GPU monitoring**
+**تنظيف عميق، تحليل مساحة الأقراص، وتحسين الذاكرة في برنامج واحد مجاني**
+**A free Windows app for deep cleaning, disk space analysis and RAM optimization**
 
 واجهة حديثة داكنة وفاتحة · عربي وإنجليزي · يفحص كل الأقراص · يتحدث تلقائياً
 Modern dark / light UI · Arabic and English · scans every drive · updates itself
@@ -18,19 +18,17 @@ Modern dark / light UI · Arabic and English · scans every drive · updates its
 
 ## نبذة عن البرنامج
 
-**K-Clean** يساعدك ترجّع مساحة قرصك وتسرّع جهازك بدون ما تحتاج عدة برامج. فيه خمس صفحات:
+**K-Clean** يساعدك ترجّع مساحة قرصك وتسرّع جهازك بدون ما تحتاج عدة برامج. فيه ثلاث صفحات:
 
 1. **التنظيف**: تختار اللي تبي تنظفه (ملفات مؤقتة، كاش المتصفحات، كاش كرت الشاشة، تقارير الأعطال، سلة المحذوفات، كاش Steam وغيرها)، أو تسوي **تنظيف عميق**. يبحث في **كل الأقراص** مو بس C:.
 2. **تحليل المساحة**: يوريك أي مجلد وأي ملف ياخذ مساحة قرصك، بسرعة (قرص النظام بحدود 7 ثواني)، وتقدر تفتح المجلد وتحذف مباشرة من البرنامج.
-3. **الذاكرة**: تحسين الرام بضغطة وحدة، مع تحسين تلقائي ومراقبة حية.
-4. **المعالج**: معلومات المعالج، تسكير برامج الخلفية اللي تختارها، وخطة الأداء العالي.
-5. **كرت الشاشة**: الاستخدام والحرارة والذاكرة، ومسح كاش الشيدرات.
+3. **الذاكرة**: تحسين الرام بضغطة وحدة، وتحسين تلقائي يشتغل بالخلفية بدون ما يطلع لك، ومراقبة حية.
 
 شرح كل خيار ووش يحذف بالضبط موجود في **[دليل الاستخدام](docs/USER-GUIDE.md)**.
 
 ## About
 
-**K-Clean** gives you back disk space and speeds up your PC without juggling several tools. It has five pages: a **Cleaner** (basic and deep cleaning across every drive), a fast **Disk analyzer** (see what is eating your space, then act on it right there), a **Memory** optimizer (one-click RAM optimization, auto mode and live monitoring), a **CPU** page (details, closing the background apps you pick, High performance plan) and a **Graphics card** page (usage, temperature, VRAM, shader cache cleanup).
+**K-Clean** gives you back disk space and speeds up your PC without juggling several tools. It has three pages: a **Cleaner** (basic and deep cleaning across every drive), a fast **Disk analyzer** (see what is eating your space, then act on it right there) and a **Memory** optimizer (one-click RAM optimization, a quiet background auto mode and live monitoring).
 
 Every option and exactly what it deletes is explained in the **[User guide](docs/USER-GUIDE.md)**.
 
@@ -65,9 +63,9 @@ Every option and exactly what it deletes is explained in the **[User guide](docs
 ### الذاكرة / Memory
 - عداد دائري حي مع تفاصيل: مستخدمة، متاحة، Cached، Standby، Modified، حرة.
 - **حسّن الآن** بثلاث طرق: تفريغ الذاكرة، مسح قائمة Standby، وDefrag.
-- **تحسين تلقائي**: عند انخفاض الذاكرة، أو كل فترة، وبس لما المعالج فاضي.
+- **تحسين تلقائي**: عند انخفاض الذاكرة أو كل فترة. يشتغل بالخلفية بدون نافذة ولا إشعار، وما يلمس البرنامج أو اللعبة اللي قدامك.
 - أيقونة في شريط المهام تعرض نسبة الاستخدام، إشعار بعد التحسين، اختصار لوحة مفاتيح، وتشغيل مع ويندوز.
-- One-click optimize, auto optimize (low memory / interval / CPU idle), live tray icon, hotkey and run at startup.
+- One-click optimize, quiet background auto optimize (low memory / interval) that never touches the app or game in front of you, live tray icon, hotkey and run at startup.
 
 ---
 

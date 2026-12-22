@@ -1,5 +1,19 @@
 # سجل التغييرات / Changelog
 
+## 1.0.9 (2026-12-22)
+
+- شلنا صفحتي المعالج وكرت الشاشة. لو كنت مشغّل خطة الأداء العالي من البرنامج تبقى زي ما هي، وتغيّرها من إعدادات الطاقة في ويندوز أو ترجع خطتك القديمة لو حذفت البرنامج. وتسكير برامج الخلفية كل فترة وقف معها.
+- تحسين الذاكرة صار ما يفرّغ ذاكرة البرنامج اللي قدامك (اللعبة مثلاً) ولا K-Clean نفسه ولا برامج الشاشة والصوت، ويمسح الكاش قبل ما يفرّغ البرامج بدل بعدها، فاللي ينسحب من البرامج يرجع لها بسرعة لو احتاجته.
+- التحسين التلقائي يشتغل بالخلفية بدون نافذة ولا إشعار، وأخف من "حسّن الآن"، ولو فيه لعبة أو فيديو بملء الشاشة ما يمسح الكاش ولا يكتب على القرص.
+- لما يكون التحسين التلقائي شغال، زر الإغلاق يخلي البرنامج جنب الساعة عشان يكمل شغله. وإذا فتحته وهو شغال يرجع نفس البرنامج بدل ما تنفتح نسخة ثانية.
+- رسالة الخطأ اللي كانت ممكن تطلع فوق الألعاب انشالت. الأخطاء، وأي مرة تعلّق فيها النافذة أكثر من ثانيتين، تنكتب في `%LOCALAPPDATA%\K-Clean\k-clean.log`.
+
+- The CPU and Graphics card pages are gone. If you turned on High performance from K-Clean it stays on; change it in Windows power settings, or uninstall K-Clean to get your previous plan back. Closing background apps on a timer stopped with them.
+- Memory optimization no longer empties the memory of the app in front of you (a game, say), K-Clean itself, or the display and audio processes. It purges the cache before trimming apps instead of after, so what it takes from an app comes back quickly if the app needs it.
+- Auto optimize runs quietly in the background with no window and no notification, is lighter than Optimize now, and never purges the cache or writes to disk while a game or video is full screen.
+- While auto optimize is on, closing the window keeps K-Clean in the tray so it can keep working. Opening K-Clean again brings that copy back instead of starting a second one.
+- The error message box that could appear over games is gone. Errors, and any time the window stops responding for more than two seconds, are written to `%LOCALAPPDATA%\K-Clean\k-clean.log`.
+
 ## 1.0.8 (2026-12-07)
 
 - أمان: "مخلفات التحديث على كل الأقراص" ما عاد يمسح مجلد Temp و tmp في جذر الأقراص، لأنها ممكن تكون مجلدات للمستخدم.

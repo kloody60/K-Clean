@@ -1,6 +1,6 @@
 # دليل استخدام K-Clean / K-Clean User Guide
 
-النسخة: 1.0.8 · Version 1.0.8
+النسخة: 1.0.9 · Version 1.0.9
 
 [العربي](#العربي) · [English](#english)
 
@@ -16,15 +16,13 @@
 
 ### الصفحات
 
-البرنامج فيه خمس صفحات من الأزرار اللي فوق:
+البرنامج فيه ثلاث صفحات من الأزرار اللي فوق:
 
 | الصفحة | وش تسوي |
 |---|---|
 | التنظيف | تختار وش تنظف وتشغّل التنظيف أو الفحص |
 | تحليل المساحة | يوريك أي مجلد وأي ملف ماكل مساحة قرصك |
 | الذاكرة | يفضّي الرام بضغطة، أو تلقائياً |
-| المعالج | معلومات المعالج، وتسكير برامج الخلفية اللي تختارها، وخطة الطاقة |
-| كرت الشاشة | معلومات الكرت، ومسح كاش الشيدرات |
 
 ### صفحة التنظيف
 
@@ -78,19 +76,10 @@
 
 ### صفحة الذاكرة
 
-- **حسّن الآن** يفضّي الرام بثلاث طرق تقدر تختارها: تفريغ ذاكرة البرامج، مسح قائمة Standby، و Defrag.
-- **التحسين التلقائي**: لما الرام تنزل تحت نسبة تحددها، أو كل فترة، وبس لما المعالج فاضي.
+- **حسّن الآن** يفضّي الرام بثلاث طرق تقدر تختارها: تفريغ ذاكرة البرامج، مسح قائمة Standby، و Defrag. ما يلمس البرنامج اللي قدامك ولا برامج الشاشة والصوت.
+- **التحسين التلقائي**: لما الرام تنزل تحت نسبة تحددها، أو كل فترة، ولما المعالج مو مشغول. يشتغل بالخلفية بدون نافذة ولا إشعار، وأخف من "حسّن الآن". ولو فيه لعبة أو فيديو بملء الشاشة ما يمسح الكاش أبداً.
+- لما يكون التحسين التلقائي شغال، زر الإغلاق يخلي البرنامج جنب الساعة عشان يكمل شغله. للخروج: كليك يمين على أيقونته جنب الساعة ثم **خروج**.
 - تقدر تخلي نسبة الرام تطلع على أيقونة البرنامج جنب الساعة، وتحط اختصار لوحة مفاتيح، وتشغّله مع ويندوز.
-
-### صفحة المعالج
-
-- تعرض اسم المعالج والاستخدام والسرعة وعدد الأنوية والخيوط ومدة التشغيل وخطة الطاقة.
-- **برامج الخلفية**: قائمة البرامج اللي شغالة بدون نافذة. حدد اللي تبي تسكّرها واضغط **حسّن الآن**. برامج النظام والحماية والتعريفات ما تطلع في القائمة، والبرامج اللي فاتحها قدامك ما تتسكر.
-- **خطة الأداء العالي**: تخلي المعالج يشتغل بسرعته الكاملة. لما تطفيها يرجع لخطتك القديمة. لو حذفت البرنامج يرجّع خطتك القديمة بعد.
-
-### صفحة كرت الشاشة
-
-تعرض الاستخدام والحرارة والسرعة ونسخة التعريف والذاكرة. **مسح كاش الكرت** يحذف كاش الشيدرات، وهذا مفيد بعد تحديث التعريف أو لو لعبة صارت تقطّع.
 
 ### الإعدادات والتحديثات
 
@@ -108,7 +97,7 @@
 |---|---|
 | ويندوز يقول "Windows protected your PC" | المثبّت مو موقّع رقمياً. اضغط More info ثم Run anyway. وتقدر تقارن بصمة الملف مع اللي في صفحة الإصدار |
 | النافذة تطلع سودا | حدّث لآخر إصدار، ولو استمرت بلّغ عنها في Issues |
-| البرنامج طلع رسالة خطأ | الخطأ ينحفظ في `%TEMP%\kc_error.txt`. أرسله مع البلاغ |
+| البرنامج علّق أو صار فيه خطأ | ينكتب في `%LOCALAPPDATA%\K-Clean\k-clean.log`، مع أي مرة النافذة علّقت فيها أكثر من ثانيتين. أرسله مع البلاغ |
 | المساحة المحررة أقل من الفحص | الملفات اللي برامج فاتحتها ما تنحذف، وهذا طبيعي |
 
 ---
@@ -128,8 +117,6 @@
 | Cleaning | Pick what to clean, then clean or scan |
 | Disk analyzer | Shows which folders and files use your disk space |
 | Memory | Frees RAM with one click, or automatically |
-| CPU | Processor details, closing the background apps you pick, power plan |
-| Graphics card | GPU details and shader cache cleanup |
 
 ### Cleaning page
 
@@ -178,15 +165,7 @@ Pick a drive or folder and scan. The folder tree is sorted by size. Click a colu
 
 ### Memory
 
-**Optimize now** frees RAM in up to three ways: trimming app working sets, purging the standby list, and defrag. **Auto optimize** runs when free memory drops below your threshold or on a timer, and only while the CPU is idle. The tray icon can show memory usage, and you can set a hotkey and start with Windows.
-
-### CPU
-
-Shows the processor name, usage, speed, cores and threads, uptime and power plan. The **background apps** list shows programs running without a window. Tick the ones you want closed and press **Optimize now**. System, security and driver programs are never listed, and apps you have open are never closed. The **High performance** switch runs the CPU at full speed; turning it off returns to your previous plan, and so does uninstalling K-Clean.
-
-### Graphics card
-
-Shows usage, temperature, clock, driver version and video memory. **Clear GPU cache** removes the shader cache, which helps after a driver update or when a game starts stuttering.
+**Optimize now** frees RAM in up to three ways: trimming app working sets, purging the standby list, and defrag. It never touches the app in front of you or the display and audio processes. **Auto optimize** runs when free memory drops below your threshold or on a timer, while the CPU is not busy. It works quietly in the background with no window and no notification, is lighter than Optimize now, and never purges the cache while a game or video is full screen. While auto optimize is on, closing the window keeps K-Clean in the tray so it can keep working; to quit, right-click its tray icon and choose **Exit**. The tray icon can show memory usage, and you can set a hotkey and start with Windows.
 
 ### Settings and updates
 
@@ -202,5 +181,5 @@ Use Windows **Settings → Apps**, or `Uninstall.exe` in the install folder. Uni
 |---|---|
 | "Windows protected your PC" | The installer is not code-signed. Click More info, then Run anyway. You can compare the file's SHA-256 with the one on the release page |
 | The window turns black | Update to the latest version; if it persists, report it in Issues |
-| An error message appears | The details are saved to `%TEMP%\kc_error.txt`. Attach it to your report |
+| K-Clean froze or hit an error | It is written to `%LOCALAPPDATA%\K-Clean\k-clean.log`, together with any time the window stopped responding for more than two seconds. Attach it to your report |
 | Less space freed than the scan showed | Files that other apps have open cannot be deleted; this is normal |
