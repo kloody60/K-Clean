@@ -47,8 +47,8 @@ Every option and exactly what it deletes is explained in the **[User guide](docs
 ## المميزات / Features
 
 ### التنظيف / Cleaning
-- **تنظيف أساسي**: ملفات Temp، كاش Windows Update، Prefetch، كاش الصور المصغرة، كاش المتصفحات (Chrome / Edge / Brave / Firefox بدون ما يمس كلمات السر أو التاريخ)، كاش الشيدرز، كاش البرامج، تقارير الأعطال، سلة المحذوفات، وكاش Steam على كل الأقراص.
-- **تنظيف عميق**: Disk Cleanup الكامل، تنظيف مخزن مكونات ويندوز (DISM)، سجلات ويندوز، Delivery Optimization، كاش تطبيقات المتجر، ملفات dump الكبيرة، مخلفات التحديث على كل الأقراص، وفحص شامل للملفات المؤقتة.
+- **تنظيف أساسي**: ملفات Temp، كاش Windows Update، كاش الصور المصغرة، كاش المتصفحات (Chrome / Edge / Brave / Firefox بدون ما يمس كلمات السر أو التاريخ)، كاش الشيدرز، كاش البرامج، تقارير الأعطال، سلة المحذوفات، وكاش Steam على كل الأقراص.
+- **تنظيف عميق**: كل الأساسي، ومعه Prefetch، Disk Cleanup الكامل، تنظيف مخزن مكونات ويندوز (DISM)، سجلات ويندوز، Delivery Optimization، كاش تطبيقات المتجر، ملفات dump الكبيرة، مخلفات التحديث على كل الأقراص، وفحص شامل للملفات المؤقتة.
 - **عمليات حساسة** (تطلع لها رسالة تأكيد): مسح سجلات الأحداث، حذف نقاط الاستعادة، كاش المطورين.
 - **فحص بدون حذف** يوريك كم ممكن يتحرر قبل ما تحذف شي، وزر **إيقاف** أثناء التنظيف.
 - Basic and deep cleaning, advanced options with a confirmation prompt, a scan-only mode and a Stop button.

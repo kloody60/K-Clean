@@ -1,6 +1,6 @@
 # دليل استخدام K-Clean / K-Clean User Guide
 
-النسخة: 1.0.9 · Version 1.0.9
+النسخة: 1.0.10 · Version 1.0.10
 
 [العربي](#العربي) · [English](#english)
 
@@ -26,7 +26,7 @@
 
 ### صفحة التنظيف
 
-فوق تشوف كل أقراصك والمساحة الفاضية فيها. تحت فيه أزرار سريعة: **الأساسي** يحدد الخيارات الآمنة، **تنظيف عميق** يحدد كل شي ما عدا الحساس، **تحديد الكل** و **إلغاء التحديد**.
+فوق تشوف كل أقراصك والمساحة الفاضية فيها. تحت فيه أزرار سريعة: **الأساسي** يحدد خيارات قسم التنظيف الأساسي وبس، **تنظيف عميق** يحدد الأساسي والعميق كله (ومعه Prefetch) ما عدا الحساس، **تحديد الكل** و **إلغاء التحديد**.
 
 #### التنظيف الأساسي
 
@@ -34,7 +34,6 @@
 |---|---|---|
 | الملفات المؤقتة | مجلد Temp حقك و Windows\Temp | الملفات المفتوحة تنتخطى |
 | كاش تحديثات ويندوز | SoftwareDistribution\Download | يوقف خدمة التحديث لحظات ويرجّعها |
-| Prefetch | ملفات تسريع فتح البرامج | مطفي افتراضياً، لأن البرامج تفتح أبطأ أول مرة بعده |
 | كاش الصور المصغرة والأيقونات | كاش المستكشف | يتبني من جديد |
 | كاش المتصفحات | كاش Chrome و Edge و Brave و Firefox | ما يلمس كلمات السر ولا السجل ولا الكوكيز |
 | كاش الشيدرز | كاش DirectX و NVIDIA و AMD | أول تشغيل للعبة ممكن يكون أبطأ شوي |
@@ -47,6 +46,7 @@
 
 | الخيار | وش يسوي | ملاحظة |
 |---|---|---|
+| Prefetch | ملفات تسريع فتح البرامج | البرامج تفتح أبطأ أول مرة بعده |
 | Disk Cleanup الكامل | يشغّل cleanmgr بكل الفئات ما عدا Downloads | ياخذ دقائق |
 | تنظيف مخزن مكونات ويندوز (DISM) | يحذف نسخ التحديثات القديمة | بعده ما تقدر تلغي تثبيت التحديثات القديمة |
 | سجلات ويندوز | Windows\Logs و Panther | |
@@ -120,7 +120,7 @@
 
 ### Cleaning page
 
-The top row shows every drive and its free space. **Basic** selects the safe options, **Deep clean** selects everything except the sensitive ones, plus **Select all** and **Clear**.
+The top row shows every drive and its free space. **Basic** selects only the basic cleaning options, **Deep clean** selects everything in basic and deep (Prefetch included) except the sensitive ones, plus **Select all** and **Clear**.
 
 #### Basic cleaning
 
@@ -128,7 +128,6 @@ The top row shows every drive and its free space. **Basic** selects the safe opt
 |---|---|---|
 | Temp files | Your Temp folder and Windows\Temp | Files in use are skipped |
 | Windows Update cache | SoftwareDistribution\Download | Stops the update services for a moment, then starts them again |
-| Prefetch | App launch speed-up files | Off by default: apps open slower once afterwards |
 | Thumbnail & icon cache | Explorer cache | Rebuilt automatically |
 | Browser caches | Chrome, Edge, Brave and Firefox cache | Passwords, history and cookies are not touched |
 | GPU shader cache | DirectX, NVIDIA and AMD cache | A game's first start may be a little slower |
@@ -141,6 +140,7 @@ The top row shows every drive and its free space. **Basic** selects the safe opt
 
 | Option | What it does | Note |
 |---|---|---|
+| Prefetch | App launch speed-up files | Apps open slower once afterwards |
 | Full Disk Cleanup | Runs cleanmgr with every category except Downloads | Takes several minutes |
 | Component store cleanup (DISM) | Removes old update copies | Old updates can no longer be uninstalled |
 | Windows logs | Windows\Logs and Panther | |
