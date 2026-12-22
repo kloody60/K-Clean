@@ -41,7 +41,7 @@ K-Clean يرجّع لك مساحة القرص ويخفف الجهاز بدون �
 2. اضغط «الأساسي» للتنظيف اليومي، يحدد قسم التنظيف الأساسي وبس. أو «تنظيف عميق» اللي يزيد عليه Prefetch و Disk Cleanup الكامل و DISM وغيرها. العميق ياخذ وقت أطول، و DISM يمنع إلغاء تثبيت التحديثات القديمة، فخلّه كل فترة مو كل يوم.
 3. اضغط «ابدأ التنظيف». تقدر توقفه بزر «إيقاف التنظيف» في أي لحظة.
 
-الخيارات الحساسة (سجلات الأحداث، نقاط الاستعادة، كاش المطورين) ما تنحدد مع العميق. لازم تحددها بيدك وتوافق على رسالة التأكيد.
+الخيارات الحساسة (سجلات الأحداث، نقاط الاستعادة، كاش المطورين) ما يحددها «الأساسي» ولا «تنظيف عميق». تنحدد بيدك أو مع «تحديد الكل»، وقبل ما تشتغل تطلع رسالة تأكيد.
 
 ### المميزات
 
@@ -63,7 +63,7 @@ K-Clean يرجّع لك مساحة القرص ويخفف الجهاز بدون �
 - مخلفات التحديث، وملفات .tmp و Thumbs.db على كل الأقراص
 - تفضية الرام
 
-والحساسة اللي ما تنحدد إلا بيدك: مسح سجلات الأحداث، حذف نقاط الاستعادة، وكاش المطورين (gradle و nuget و huggingface).
+والحساسة، وتطلب تأكيد قبل ما تشتغل: مسح سجلات الأحداث، حذف نقاط الاستعادة، وكاش المطورين (gradle و nuget و huggingface).
 
 #### تحليل المساحة
 
@@ -131,7 +131,7 @@ K-Clean needs administrator rights to reach system folders, so Windows asks for 
 2. Press *Basic* for everyday cleaning; it selects the Basic section only. Or press *Deep clean*, which adds Prefetch, the full Disk Cleanup, DISM and more. Deep takes longer, and DISM stops old updates from being uninstalled, so run it now and then rather than every day.
 3. Press *Start cleaning*. *Stop cleaning* ends it at any moment.
 
-The sensitive options (Event Logs, restore points, developer caches) are never selected by Deep clean. You tick them yourself and confirm a prompt.
+The sensitive options (Event Logs, restore points, developer caches) are never selected by Basic or Deep clean. You tick them yourself or with *Select all*, and they ask for confirmation before they run.
 
 ### Features
 
@@ -153,7 +153,7 @@ Deep clean adds:
 - Update leftovers, plus .tmp and Thumbs.db files on every drive
 - Freeing RAM
 
-The sensitive options, selected only by hand: clear Event Logs, delete restore points, and developer caches (gradle, nuget, huggingface).
+The sensitive options, which ask for confirmation first: clear Event Logs, delete restore points, and developer caches (gradle, nuget, huggingface).
 
 #### Disk analyzer
 
