@@ -1,5 +1,17 @@
 # سجل التغييرات / Changelog
 
+## 1.0.11 (2026-12-23)
+
+- خيار جديد في التنظيف الأساسي: "كاش برامج الألعاب" لـ Epic و Battle.net و GOG Galaxy و Ubisoft Connect. يمسح بس المجلدات اللي اسمها كاش، فالألعاب وتسجيل الدخول والإعدادات ما تنمس، وإذا البرنامج مفتوح يتخطاه.
+- خيار جديد في التنظيف العميق، مطفي افتراضياً: "ملفات تثبيت تعريفات كرت الشاشة". يمسح C:\NVIDIA و C:\AMD اللي تبقى بعد تثبيت التعريف، وملفات التعريفات اللي نزّلها تطبيق NVIDIA (لو احتاجها ينزّلها من جديد). التعريف المثبّت ما ينمس.
+- كاش المتصفحات صار يشمل Opera و Opera GX و Vivaldi، بنفس الطريقة: الكاش بس، بدون كلمات السر والسجل والكوكيز.
+- كاش البرامج صار يمسح كاش كرت الشاشة حق Discord بعد.
+
+- New Basic option: "Game launcher caches" for Epic, Battle.net, GOG Galaxy and Ubisoft Connect. It removes only folders named as caches, so games, sign-ins and settings are not touched, and a launcher that is open is skipped.
+- New Deep option, off by default: "Graphics driver installer leftovers". It removes C:\NVIDIA and C:\AMD, which stay behind after a driver install, and the driver files the NVIDIA app downloaded (it downloads them again if needed). The installed driver is not touched.
+- Browser caches now include Opera, Opera GX and Vivaldi, the same way: cache only, no passwords, history or cookies.
+- App caches now also clear Discord's GPU caches.
+
 ## 1.0.10 (2026-12-22)
 
 - زر "تنظيف عميق" صار يشغّل Prefetch بعد، لأن Prefetch انتقل لقسم التنظيف العميق. وزر "الأساسي" يحدد قسم التنظيف الأساسي كله وبس.

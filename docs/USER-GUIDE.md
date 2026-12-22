@@ -1,6 +1,6 @@
 # دليل استخدام K-Clean / K-Clean User Guide
 
-النسخة: 1.0.10 · Version 1.0.10
+النسخة: 1.0.11 · Version 1.0.11
 
 [العربي](#العربي) · [English](#english)
 
@@ -35,12 +35,13 @@
 | الملفات المؤقتة | مجلد Temp حقك و Windows\Temp | الملفات المفتوحة تنتخطى |
 | كاش تحديثات ويندوز | SoftwareDistribution\Download | يوقف خدمة التحديث لحظات ويرجّعها |
 | كاش الصور المصغرة والأيقونات | كاش المستكشف | يتبني من جديد |
-| كاش المتصفحات | كاش Chrome و Edge و Brave و Firefox | ما يلمس كلمات السر ولا السجل ولا الكوكيز |
+| كاش المتصفحات | كاش Chrome و Edge و Brave و Firefox و Opera و Vivaldi | ما يلمس كلمات السر ولا السجل ولا الكوكيز |
 | كاش الشيدرز | كاش DirectX و NVIDIA و AMD | أول تشغيل للعبة ممكن يكون أبطأ شوي |
 | كاش البرامج | npm و pip و VS Code و Discord و Steam | |
 | تقارير الأعطال | CrashDumps و WER و Minidump | |
 | سلة المحذوفات | السلة في كل الأقراص | ما ترجع |
 | كاش Steam على كل الأقراص | shadercache و temp داخل steamapps | الألعاب والـ workshop ما تنمس |
+| كاش برامج الألعاب | كاش Epic و Battle.net و GOG Galaxy و Ubisoft Connect | مجلدات الكاش بس، تسجيل الدخول ما ينمس، واللي مفتوح يتخطاه |
 
 #### التنظيف العميق
 
@@ -53,6 +54,7 @@
 | كاش Delivery Optimization | ملفات مشاركة التحديثات | |
 | كاش تطبيقات المتجر | TempState و INetCache للتطبيقات | |
 | ملفات dump الكبيرة | MEMORY.DMP و LiveKernelReports | تحتاجها بس لو تحلل شاشة زرقا |
+| ملفات تثبيت تعريفات كرت الشاشة | C:\NVIDIA و C:\AMD والتعريفات اللي نزّلها تطبيق NVIDIA | التعريف المثبّت ما ينمس |
 | مخلفات التحديث على كل الأقراص | $Windows.~BT و $Windows.~WS و found.* | |
 | فحص كل الأقراص | ملفات .tmp و Thumbs.db | بس الأقدم من يوم، وما يدخل Windows و Program Files و AppData ومجلدات الألعاب والمشاريع |
 | تنظيف الرامات | يفضّي الرام | البرامج ممكن تبطى لحظة |
@@ -129,12 +131,13 @@ The top row shows every drive and its free space. **Basic** selects only the bas
 | Temp files | Your Temp folder and Windows\Temp | Files in use are skipped |
 | Windows Update cache | SoftwareDistribution\Download | Stops the update services for a moment, then starts them again |
 | Thumbnail & icon cache | Explorer cache | Rebuilt automatically |
-| Browser caches | Chrome, Edge, Brave and Firefox cache | Passwords, history and cookies are not touched |
+| Browser caches | Chrome, Edge, Brave, Firefox, Opera and Vivaldi cache | Passwords, history and cookies are not touched |
 | GPU shader cache | DirectX, NVIDIA and AMD cache | A game's first start may be a little slower |
 | App caches | npm, pip, VS Code, Discord, Steam | |
 | Crash reports | CrashDumps, WER, Minidump | |
 | Recycle Bin | The Recycle Bin on every drive | Cannot be undone |
 | Steam cache on all drives | shadercache and temp inside steamapps | Games and workshop content are not touched |
+| Game launcher caches | Epic, Battle.net, GOG Galaxy and Ubisoft Connect cache | Cache folders only; sign-ins are not touched and an open launcher is skipped |
 
 #### Deep cleaning
 
@@ -147,6 +150,7 @@ The top row shows every drive and its free space. **Basic** selects only the bas
 | Delivery Optimization cache | Update sharing files | |
 | Store apps cache | TempState and INetCache of Store apps | |
 | Large dump files | MEMORY.DMP and LiveKernelReports | Only needed to analyse a blue screen |
+| Graphics driver installer leftovers | C:\NVIDIA, C:\AMD and drivers downloaded by the NVIDIA app | The installed driver is not touched |
 | Update leftovers on all drives | $Windows.~BT, $Windows.~WS, found.* | |
 | Scan all drives | .tmp and Thumbs.db files | Only files older than a day; skips Windows, Program Files, AppData, game and code folders |
 | Free up RAM | Frees memory | Apps may pause briefly |
