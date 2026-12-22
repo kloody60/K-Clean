@@ -3,61 +3,166 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>K-Clean — منظّف ويندوز</title>
-<meta name="description" content="K-Clean: تنظيف عميق، محلل مساحة، ومحسّن رام لويندوز مع تحديث تلقائي.">
+<title>K-Clean</title>
+<meta name="description" content="K-Clean: منظّف ويندوز مجاني، محلل مساحة، ومحسّن رام مع تحديث تلقائي. A free Windows cleaner, disk analyzer and RAM optimizer that updates itself.">
 <meta property="og:title" content="K-Clean">
-<meta property="og:description" content="Windows cleaner, disk analyzer and RAM optimizer with auto-updates.">
+<meta property="og:description" content="A free Windows cleaner, disk analyzer and RAM optimizer that updates itself. Arabic and English.">
 <meta property="og:image" content="https://kloody60.github.io/K-Clean/screenshots/01-cleaning.png">
 <style>
-:root{--bg:#0e1015;--s:#171a22;--t:#eef0f6;--m:#9aa3b5;--a:#7c5cff;--a2:#f5b942;--b:#262b38}
+:root{--bg:#0e1015;--s:#171a22;--t:#eef0f6;--m:#9aa3b5;--a:#7c5cff;--a2:#4f7cff;--b:#262b38}
 @media (prefers-color-scheme:light){:root{--bg:#f6f7fb;--s:#fff;--t:#161821;--m:#5b6477;--b:#e2e5ee}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.7 "Segoe UI",Tahoma,sans-serif}
-.w{max-width:960px;margin:0 auto;padding:0 20px}
-header{padding:64px 0 32px;text-align:center}
-h1{font-size:52px;margin:0;background:linear-gradient(90deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
-p.l{color:var(--m);font-size:19px;margin:8px 0 24px}
-.btn{display:inline-block;background:linear-gradient(90deg,var(--a),#a45cff);color:#fff;text-decoration:none;padding:14px 32px;border-radius:12px;font-weight:600;font-size:18px}
-.sub{color:var(--m);font-size:13px;margin-top:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:32px 0}
-.c{background:var(--s);border:1px solid var(--b);border-radius:14px;padding:20px}
-.c h3{margin:0 0 6px}.c p{margin:0;color:var(--m)}
-img{width:100%;border-radius:12px;border:1px solid var(--b);margin:12px 0}
-pre{background:var(--s);border:1px solid var(--b);border-radius:10px;padding:12px 16px;direction:ltr;text-align:left;overflow:auto}
-h2{margin-top:48px}
-footer{text-align:center;color:var(--m);padding:40px 0;font-size:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.75 "Segoe UI",Tahoma,sans-serif}
+.w{max-width:980px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+nav b{font-size:20px}
+.lang{display:flex;gap:6px}
+.lang button{background:var(--s);color:var(--t);border:1px solid var(--b);border-radius:8px;padding:6px 14px;font:inherit;font-size:15px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--a);border-color:var(--a);color:#fff}
+header{padding:40px 0 24px;text-align:center}
+h1{font-size:56px;margin:0;line-height:1.2}
+p.l{color:var(--m);font-size:20px;margin:10px auto 26px;max-width:680px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--a2),var(--a));color:#fff;text-decoration:none;padding:15px 34px;border-radius:12px;font-weight:600;font-size:19px}
+.sub{color:var(--m);font-size:14px;margin-top:12px}
+.shot{width:100%;border-radius:12px;border:1px solid var(--b);margin:28px 0 8px;display:block}
+h2{margin:56px 0 12px;font-size:30px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px;margin-top:20px}
+.feat h3{margin:0 0 4px;font-size:20px}
+.feat p{margin:0;color:var(--m)}
+ol.steps{padding-inline-start:24px}
+ol.steps li{margin:10px 0}
+.note{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:14px 18px;color:var(--m);margin-top:18px}
+kbd{background:var(--s);border:1px solid var(--b);border-radius:6px;padding:1px 7px;font:inherit;font-size:15px;color:var(--t)}
+pre{background:var(--s);border:1px solid var(--b);border-radius:10px;padding:12px 16px;direction:ltr;text-align:left;overflow:auto;font-size:15px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:10px;border:1px solid var(--b)}
+.gallery figcaption{color:var(--m);font-size:15px;text-align:center}
+footer{text-align:center;color:var(--m);padding:48px 0;font-size:15px}
 a{color:var(--a)}
+[data-l]{display:none}
+html[lang="ar"] [data-l="ar"],html[lang="en"] [data-l="en"]{display:revert}
+html[lang="ar"] .shot[data-l="ar"],html[lang="en"] .shot[data-l="en"]{display:block}
+@media (max-width:700px){.feat,.gallery{grid-template-columns:1fr}h1{font-size:42px}}
 </style>
 </head>
 <body>
 <div class="w">
+<nav>
+<b>K-Clean</b>
+<div class="lang" role="group" aria-label="Language">
+<button type="button" data-set="ar" lang="ar">العربية</button>
+<button type="button" data-set="en" lang="en">English</button>
+</div>
+</nav>
+
 <header>
 <h1>K-Clean</h1>
-<p class="l">تنظيف عميق · محلل مساحة · محسّن رام · تحديث تلقائي<br><span dir="ltr">Deep cleaner · Disk analyzer · RAM optimizer · Auto-updates</span></p>
-<a class="btn" href="https://github.com/kloody60/K-Clean/releases/latest/download/K-Clean-Setup.exe">تحميل K-Clean لويندوز</a>
-<div class="sub">Windows 10 / 11 · مجاني · عربي وإنجليزي · داكن وفاتح</div>
+<p class="l" data-l="ar">ينظف جهازك على كل الأقراص، يوريك وش ماكل المساحة، ويفضّي الرام. مجاني، ويحدّث نفسه.</p>
+<p class="l" data-l="en">Cleans your PC across every drive, shows what is eating your space, and frees RAM. Free, and it updates itself.</p>
+<a class="btn" href="https://github.com/kloody60/K-Clean/releases/latest/download/K-Clean-Setup.exe"><span data-l="ar">تحميل K-Clean لويندوز</span><span data-l="en">Download K-Clean for Windows</span></a>
+<div class="sub" data-l="ar">Windows 10 و 11 · مجاني بدون إعلانات · عربي وإنجليزي · داكن وفاتح</div>
+<div class="sub" data-l="en">Windows 10 and 11 · free, no ads · Arabic and English · dark and light</div>
 </header>
 
-<div class="grid">
-<div class="c"><h3>🧹 تنظيف عميق</h3><p>اختر اللي تبي تنظفه، على كل الأقراص، مع تنظيف الرامات.</p></div>
-<div class="c"><h3>📊 محلل المساحة</h3><p>تصفّح أحجام المجلدات بسرعة، وكليك يمين: فتح المكان، نسخ المسار، حذف وأكثر.</p></div>
-<div class="c"><h3>⚡ محسّن الرام</h3><p>تفريغ الذاكرة يدوياً أو تلقائياً، أيقونة في شريط المهام واختصار.</p></div>
-<div class="c"><h3>🔄 تحديث تلقائي</h3><p>يتحدث لحظة ما تفتحه، ويتأكد من البصمة قبل التثبيت.</p></div>
+<img class="shot" data-l="ar" src="screenshots/01-cleaning.png" alt="صفحة التنظيف في K-Clean">
+<img class="shot" data-l="en" src="screenshots/02-cleaning-light-english.png" alt="The K-Clean cleaning page">
+
+<section data-l="ar">
+<h2>وش يسوي</h2>
+<div class="feat">
+<div><h3>التنظيف</h3><p>ملفات مؤقتة، كاش المتصفحات وكرت الشاشة وبرامج الألعاب، تقارير الأعطال وسلة المحذوفات، على كل الأقراص. كلمات السر والسجل وتسجيل الدخول ما تنمس.</p></div>
+<div><h3>تحليل المساحة</h3><p>شجرة مجلدات مرتبة من الأكبر، أكبر 300 ملف، وكليك يمين يفتح أو يحذف من نفس المكان.</p></div>
+<div><h3>الذاكرة</h3><p>"حسّن الآن" يفضّي الرام بدون ما يلمس اللعبة اللي قدامك، والتحسين التلقائي يشتغل بالخلفية بدون ما يطلع لك.</p></div>
+<div><h3>تحديث تلقائي</h3><p>يتحقق أول ما ينفتح وكل 6 ساعات، ويتأكد من بصمة SHA-256 قبل ما يثبّت.</p></div>
 </div>
 
-<img src="screenshots/01-cleaning.png" alt="Cleaning">
-<img src="screenshots/03-disk-analyzer.png" alt="Disk analyzer">
-<img src="screenshots/05-memory.png" alt="Memory">
+<h2>التثبيت</h2>
+<ol class="steps">
+<li>حمّل <code>K-Clean-Setup.exe</code> من الزر فوق أو من <a href="https://github.com/kloody60/K-Clean/releases/latest">صفحة الإصدارات</a>.</li>
+<li>لو طلع تحذير ويندوز الأزرق اضغط <kbd>More info</kbd> ثم <kbd>Run anyway</kbd>. يطلع لأن الملف مو موقّع رقمياً، وتقدر تقارن بصمته مع المكتوبة في ملاحظات الإصدار.</li>
+<li>اختر اللغة ومسار التثبيت واضغط <kbd>تثبيت</kbd>.</li>
+</ol>
 
-<h2>التثبيت من سطر الأوامر</h2>
-<pre>winget install kloody60.K-Clean
-scoop bucket add kclean https://github.com/kloody60/scoop-kclean
+<h2>الاستخدام الصحيح</h2>
+<ol class="steps">
+<li>اضغط <kbd>فحص بدون حذف</kbd> أول. يوريك وش بينحذف وكم المساحة، وما يحذف شي.</li>
+<li><kbd>الأساسي</kbd> آمن لكل يوم. <kbd>تنظيف عميق</kbd> ياخذ وقت أطول وفيه DISM اللي يمنع إلغاء التحديثات القديمة، فخلّه كل فترة.</li>
+<li>اضغط <kbd>ابدأ التنظيف</kbd>. الخيارات الحساسة ما تنحدد إلا بيدك وبرسالة تأكيد.</li>
+</ol>
+<div class="note">التنظيف يحذف نهائياً، ما يروح لسلة المحذوفات. الحذف من صفحة تحليل المساحة يروح للسلة.</div>
+
+<h2>لقطات</h2>
+<div class="gallery">
+<figure><img src="screenshots/03-disk-analyzer.png" alt="تحليل المساحة" loading="lazy"><figcaption>تحليل المساحة</figcaption></figure>
+<figure><img src="screenshots/04-right-click-menu.png" alt="قائمة الكليك اليمين" loading="lazy"><figcaption>كليك يمين على أي مجلد</figcaption></figure>
+<figure><img src="screenshots/05-memory.png" alt="الذاكرة" loading="lazy"><figcaption>الذاكرة</figcaption></figure>
+<figure><img src="screenshots/07-update.png" alt="تحديث جديد" loading="lazy"><figcaption>التحديث ينزل ويتثبت لحاله</figcaption></figure>
+</div>
+
+<h2>من سطر الأوامر</h2>
+<pre>scoop bucket add kclean https://github.com/kloody60/scoop-kclean
 scoop install k-clean</pre>
+<p class="note">winget: الطلب ينتظر مراجعة Microsoft، وأول ما ينقبل يشتغل <code>winget install kloody60.K-Clean</code>.</p>
+</section>
+
+<section data-l="en">
+<h2>What it does</h2>
+<div class="feat">
+<div><h3>Cleaning</h3><p>Temp files, browser, GPU and game launcher caches, crash reports and the Recycle Bin, on every drive. Passwords, history and sign-ins are kept.</p></div>
+<div><h3>Disk analyzer</h3><p>A folder tree sorted by size, the 300 largest files, and a right-click menu to open or delete right there.</p></div>
+<div><h3>Memory</h3><p>Optimize now frees RAM without touching the game in front of you, and auto optimize runs quietly in the background.</p></div>
+<div><h3>Automatic updates</h3><p>Checks at startup and every 6 hours, and verifies the SHA-256 before installing.</p></div>
+</div>
+
+<h2>Install</h2>
+<ol class="steps">
+<li>Download <code>K-Clean-Setup.exe</code> with the button above or from the <a href="https://github.com/kloody60/K-Clean/releases/latest">Releases page</a>.</li>
+<li>If Windows shows the blue warning, click <kbd>More info</kbd>, then <kbd>Run anyway</kbd>. It appears because the installer is not code-signed; you can compare its SHA-256 with the one in the release notes.</li>
+<li>Pick your language and install folder, then click <kbd>Install</kbd>.</li>
+</ol>
+
+<h2>How to use it</h2>
+<ol class="steps">
+<li>Press <kbd>Scan only</kbd> first. It shows what would be removed and how much space it frees, and deletes nothing.</li>
+<li><kbd>Basic</kbd> is safe every day. <kbd>Deep clean</kbd> takes longer and includes DISM, which stops old updates from being uninstalled, so run it now and then.</li>
+<li>Press <kbd>Start cleaning</kbd>. Sensitive options are only selected by hand, with a confirmation prompt.</li>
+</ol>
+<div class="note">The Cleaner deletes permanently, not to the Recycle Bin. Deleting from the Disk analyzer uses the Recycle Bin.</div>
+
+<h2>Screenshots</h2>
+<div class="gallery">
+<figure><img src="screenshots/03-disk-analyzer.png" alt="Disk analyzer" loading="lazy"><figcaption>Disk analyzer</figcaption></figure>
+<figure><img src="screenshots/04-right-click-menu.png" alt="Right-click menu" loading="lazy"><figcaption>Right-click any folder</figcaption></figure>
+<figure><img src="screenshots/05-memory.png" alt="Memory" loading="lazy"><figcaption>Memory</figcaption></figure>
+<figure><img src="screenshots/07-update.png" alt="A new update" loading="lazy"><figcaption>Updates download and install by themselves</figcaption></figure>
+</div>
+
+<h2>Command line</h2>
+<pre>scoop bucket add kclean https://github.com/kloody60/scoop-kclean
+scoop install k-clean</pre>
+<p class="note">winget: the package is waiting for review at Microsoft; <code>winget install kloody60.K-Clean</code> works once it is accepted.</p>
+</section>
 
 <footer>
 <a href="https://github.com/kloody60/K-Clean">GitHub</a> ·
-<a href="https://github.com/kloody60/K-Clean/releases">الإصدارات</a> ·
-<a href="https://github.com/kloody60/K-Clean/issues">بلاغات</a>
+<a href="https://github.com/kloody60/K-Clean/blob/main/docs/USER-GUIDE.md"><span data-l="ar">دليل الاستخدام</span><span data-l="en">User guide</span></a> ·
+<a href="https://github.com/kloody60/K-Clean/releases"><span data-l="ar">الإصدارات</span><span data-l="en">Releases</span></a> ·
+<a href="https://github.com/kloody60/K-Clean/issues"><span data-l="ar">بلاغات واقتراحات</span><span data-l="en">Issues</span></a>
 </footer>
 </div>
+<script>
+(function(){
+  var h=document.documentElement, q=new URLSearchParams(location.search).get('lang'), s=null;
+  try{s=localStorage.getItem('kc-lang')}catch(e){}
+  function set(l){
+    h.lang=l; h.dir=l==='ar'?'rtl':'ltr';
+    document.title=l==='ar'?'K-Clean: منظّف ويندوز مجاني':'K-Clean: free Windows cleaner';
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+  }
+  set(q==='ar'||q==='en'?q:(s||((navigator.language||'').slice(0,2)==='ar'?'ar':'en')));
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set);try{localStorage.setItem('kc-lang',b.dataset.set)}catch(e){}}});
+})();
+</script>
 </body>
 </html>
