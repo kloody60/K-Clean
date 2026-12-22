@@ -11,6 +11,13 @@ A free Windows app for deep cleaning, disk space analysis and RAM optimization
 
 ![K-Clean](docs/screenshots/01-cleaning.png)
 
+### شرح بالفيديو · Video guide
+
+[![شرح K-Clean بالفيديو · K-Clean video guide](docs/video/poster-play.jpg)](https://kloody60.github.io/K-Clean/video/k-clean-guide.mp4)
+
+أقل من دقيقة: التثبيت، الاستخدام، والتحديثات<br>
+Under a minute: install, use and updates (on-screen text in Arabic)
+
 </div>
 
 ---

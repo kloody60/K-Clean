@@ -34,6 +34,9 @@ ol.steps li{margin:10px 0}
 .note{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:14px 18px;color:var(--m);margin-top:18px}
 kbd{background:var(--s);border:1px solid var(--b);border-radius:6px;padding:1px 7px;font:inherit;font-size:15px;color:var(--t)}
 pre{background:var(--s);border:1px solid var(--b);border-radius:10px;padding:12px 16px;direction:ltr;text-align:left;overflow:auto;font-size:15px}
+.vid{margin:28px 0 8px}
+.vid video{width:100%;display:block;border-radius:12px;border:1px solid var(--b);background:#0a0b14}
+.vid figcaption{color:var(--m);font-size:15px;text-align:center;margin-top:8px}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .gallery figure{margin:0}
 .gallery img{width:100%;border-radius:10px;border:1px solid var(--b)}
@@ -64,6 +67,11 @@ html[lang="ar"] .shot[data-l="ar"],html[lang="en"] .shot[data-l="en"]{display:bl
 <div class="sub" data-l="ar">Windows 10 و 11 · مجاني بدون إعلانات · عربي وإنجليزي · داكن وفاتح</div>
 <div class="sub" data-l="en">Windows 10 and 11 · free, no ads · Arabic and English · dark and light</div>
 </header>
+
+<figure class="vid">
+<video controls preload="metadata" playsinline poster="video/poster.jpg" src="video/k-clean-guide.mp4"></video>
+<figcaption><span data-l="ar">شرح بالفيديو بأقل من دقيقة: التثبيت، الاستخدام، والتحديثات.</span><span data-l="en">Video guide, under a minute: install, use and updates. The on-screen text is in Arabic.</span></figcaption>
+</figure>
 
 <img class="shot" data-l="ar" src="screenshots/01-cleaning.png" alt="صفحة التنظيف في K-Clean">
 <img class="shot" data-l="en" src="screenshots/02-cleaning-light-english.png" alt="The K-Clean cleaning page">
