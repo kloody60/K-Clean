@@ -2,8 +2,8 @@
 
 # K-Clean
 
-تنظيف عميق، تحليل مساحة الأقراص، وتحسين الذاكرة في برنامج واحد مجاني<br>
-A free Windows app for deep cleaning, disk space analysis and RAM optimization
+برنامج مجاني لتنظيف الكمبيوتر وتسريعه: تنظيف عميق، تحليل مساحة الأقراص، وتحسين الرام<br>
+A free Windows PC cleaner: deep cleaning, disk space analysis and RAM optimization
 
 ### [حمّل آخر إصدار · Download the latest version](https://github.com/kloody60/K-Clean/releases/latest)
 

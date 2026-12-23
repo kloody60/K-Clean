@@ -3,11 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>K-Clean</title>
-<meta name="description" content="K-Clean: منظّف ويندوز مجاني، محلل مساحة، ومحسّن رام مع تحديث تلقائي. A free Windows cleaner, disk analyzer and RAM optimizer that updates itself.">
-<meta property="og:title" content="K-Clean">
+<title>K-Clean | برنامج تنظيف الكمبيوتر مجاني · Free Windows PC cleaner</title>
+<meta name="description" content="K-Clean: برنامج مجاني لتنظيف الكمبيوتر وتسريعه على ويندوز، يمسح الملفات المؤقتة والكاش، يحلل مساحة القرص، ويفضّي الرام، ويحدّث نفسه. A free Windows PC cleaner, disk analyzer and RAM optimizer that updates itself.">
+<meta name="keywords" content="K-Clean, K Clean, كي كلين, برنامج تنظيف الكمبيوتر, تنظيف الجهاز, تسريع الكمبيوتر, منظف ويندوز, حذف الملفات المؤقتة, تفريغ الرام, Windows cleaner, PC cleaner, free PC cleaner, disk cleanup, disk analyzer, RAM optimizer, CCleaner alternative">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="ar" href="https://kloody60.github.io/K-Clean/?lang=ar">
+<link rel="alternate" hreflang="en" href="https://kloody60.github.io/K-Clean/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://kloody60.github.io/K-Clean/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="K-Clean">
+<meta property="og:url" content="https://kloody60.github.io/K-Clean/">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="K-Clean | برنامج تنظيف الكمبيوتر مجاني · Free Windows PC cleaner">
 <meta property="og:description" content="A free Windows cleaner, disk analyzer and RAM optimizer that updates itself. Arabic and English.">
 <meta property="og:image" content="https://kloody60.github.io/K-Clean/screenshots/01-cleaning.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "K-Clean",
+ "alternateName": [
+  "K Clean",
+  "KClean",
+  "كي كلين"
+ ],
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Windows 11, Windows 10",
+ "softwareVersion": "1.0.11",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "downloadUrl": "https://github.com/kloody60/K-Clean/releases/latest",
+ "url": "https://kloody60.github.io/K-Clean/",
+ "image": "https://kloody60.github.io/K-Clean/screenshots/01-cleaning.png",
+ "screenshot": "https://kloody60.github.io/K-Clean/screenshots/01-cleaning.png",
+ "inLanguage": [
+  "ar",
+  "en"
+ ],
+ "description": "برنامج مجاني لتنظيف الكمبيوتر وتسريعه: تنظيف عميق على كل الأقراص، تحليل مساحة، وتحسين الرام. A free Windows PC cleaner, disk analyzer and RAM optimizer.",
+ "author": {
+  "@type": "Person",
+  "name": "kloody60",
+  "url": "https://github.com/kloody60"
+ }
+}
+</script>
 <style>
 :root{--bg:#0e1015;--s:#171a22;--t:#eef0f6;--m:#9aa3b5;--a:#7c5cff;--a2:#4f7cff;--b:#262b38}
 @media (prefers-color-scheme:light){:root{--bg:#f6f7fb;--s:#fff;--t:#161821;--m:#5b6477;--b:#e2e5ee}}
@@ -61,8 +106,8 @@ html[lang="ar"] .shot[data-l="ar"],html[lang="en"] .shot[data-l="en"]{display:bl
 
 <header>
 <h1>K-Clean</h1>
-<p class="l" data-l="ar">ينظف جهازك على كل الأقراص، يوريك وش ماكل المساحة، ويفضّي الرام. مجاني، ويحدّث نفسه.</p>
-<p class="l" data-l="en">Cleans your PC across every drive, shows what is eating your space, and frees RAM. Free, and it updates itself.</p>
+<p class="l" data-l="ar">برنامج مجاني لتنظيف الكمبيوتر وتسريعه. ينظف جهازك على كل الأقراص، يوريك وش ماكل المساحة، ويفضّي الرام. مجاني، ويحدّث نفسه.</p>
+<p class="l" data-l="en">A free PC cleaner for Windows. Cleans your PC across every drive, shows what is eating your space, and frees RAM. Free, and it updates itself.</p>
 <a class="btn" href="https://github.com/kloody60/K-Clean/releases/latest/download/K-Clean-Setup.exe"><span data-l="ar">تحميل K-Clean لويندوز</span><span data-l="en">Download K-Clean for Windows</span></a>
 <div class="sub" data-l="ar">Windows 10 و 11 · مجاني بدون إعلانات · عربي وإنجليزي · داكن وفاتح</div>
 <div class="sub" data-l="en">Windows 10 and 11 · free, no ads · Arabic and English · dark and light</div>
@@ -165,7 +210,7 @@ scoop install k-clean</pre>
   try{s=localStorage.getItem('kc-lang')}catch(e){}
   function set(l){
     h.lang=l; h.dir=l==='ar'?'rtl':'ltr';
-    document.title=l==='ar'?'K-Clean: منظّف ويندوز مجاني':'K-Clean: free Windows cleaner';
+    document.title=l==='ar'?'K-Clean: برنامج مجاني لتنظيف الكمبيوتر وتسريعه':'K-Clean: free Windows PC cleaner and RAM optimizer';
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
   }
   set(q==='ar'||q==='en'?q:(s||((navigator.language||'').slice(0,2)==='ar'?'ar':'en')));
